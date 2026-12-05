@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a43">
+  <meta name="description" content="Microbes & Synthetic Biology UAS Learning Hub: materi, rumus, contoh hitungan, studi kasus, flashcards, dan latihan interaktif untuk Mikrobiologi IPB.">
+  <title>Microbes & Synthetic Biology | UAS Learning Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn mobile-only" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <a class="brand" href="#home" data-page="home"><span class="brand-mark">μ</span><span><strong>MICROBIOLOGY</strong><small>UAS LEARNING HUB</small></span></a>
+    <div class="top-actions">
+      <label class="searchbox"><span>⌕</span><input id="globalSearch" type="search" placeholder="Cari konsep, istilah, rumus..." aria-label="Cari materi"></label>
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema" title="Ganti tema">◐</button>
+    </div>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="side-label">LEARNING PATH</div>
+      <nav id="mainNav">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Beranda</button>
+        <button class="nav-item" data-page="roadmap"><span>◫</span> Peta belajar</button>
+        <div class="side-label spaced">MATERI INTI</div>
+        <button class="nav-item" data-page="foundations"><span>01</span> Fondasi molekuler</button>
+        <button class="nav-item" data-page="sequencing"><span>02</span> DNA chips & sequencing</button>
+        <button class="nav-item" data-page="synthetic"><span>03</span> Synthetic biology</button>
+        <button class="nav-item" data-page="editing"><span>04</span> Genome editing</button>
+        <button class="nav-item" data-page="applications"><span>05</span> Produk bioteknologi</button>
+        <button class="nav-item" data-page="environment"><span>06</span> Mikroba & lingkungan</button>
+        <button class="nav-item" data-page="enzymes"><span>07</span> Enzim & extremophiles</button>
+        <button class="nav-item" data-page="biosafety"><span>08</span> Biosafety & bioetika</button>
+        <div class="side-label spaced">LATIHAN & ALAT</div>
+        <button class="nav-item" data-page="formulas"><span>ƒx</span> Rumus & kalkulator</button>
+        <button class="nav-item" data-page="quiz"><span>✓</span> Latihan pilihan ganda</button>
+        <button class="nav-item" data-page="essay"><span>✎</span> Latihan esai</button>
+        <button class="nav-item" data-page="flashcards"><span>▤</span> Flashcards</button>
+        <button class="nav-item" data-page="glossary"><span>Ab</span> Glosarium</button>
+        <button class="nav-item" data-page="references"><span>↗</span> Referensi & sumber</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="progress-mini"><div class="progress-row"><span>Progres belajar</span><strong id="sideProgressText">0%</strong></div><div class="progress-track"><i id="sideProgressBar"></i></div></div>
+        <small>Versi belajar · 5 Desember 2026</small>
+      </div>
+    </aside>
+    <main id="mainContent" tabindex="-1">
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="eyebrow">MIKROBIOLOGI · UAS · IPB UNIVERSITY</div>
+          <h1>Microbes &<br><em>Synthetic Biology</em></h1>
+          <p class="hero-lead">Belajar dari dasar sampai mampu menjelaskan mekanisme, membaca data, menghitung, dan mengkritisi penerapan bioteknologi.</p>
+          <div class="hero-buttons"><button class="btn primary" data-go="roadmap">Mulai belajar <span>→</span></button><button class="btn ghost" data-go="quiz">Uji pemahaman</button></div>
+          <div class="hero-meta"><span>44 slide PPT sebagai sumber utama</span><span>•</span><span>Materi tambahan ditandai jelas</span></div>
+          <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div><div class="hero-dna">A · T<br>G · C<br>A · T</div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-kicker">MODUL</span><strong>8</strong><small>materi inti terstruktur</small></article>
+          <article class="stat-card"><span class="stat-kicker">LATIHAN</span><strong>24</strong><small>pilihan ganda bertingkat</small></article>
+          <article class="stat-card"><span class="stat-kicker">PENGUATAN</span><strong>9</strong><small>esai analitis dan studi kasus</small></article>
+          <article class="stat-card"><span class="stat-kicker">TOOLS</span><strong>6</strong><small>rumus dan kalkulator interaktif</small></article>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">START HERE</div><h2>Jalur belajar yang disarankan</h2></div><span class="muted">Dari konsep ke aplikasi</span></div>
+        <div class="roadmap-cards">
+          <button class="road-card" data-go="foundations"><span class="road-no">01</span><strong>Pahami bahasa biologinya</strong><small>DNA → RNA → protein, gen, kodon, mutasi.</small><span class="road-arrow">↗</span></button>
+          <button class="road-card" data-go="sequencing"><span class="road-no">02</span><strong>Pelajari cara membaca genom</strong><small>DNA chips, WGS, exome, dan sequencing populasi.</small><span class="road-arrow">↗</span></button>
+          <button class="road-card" data-go="synthetic"><span class="road-no">03</span><strong>Masuk ke rekayasa biologi</strong><small>Synthetic genome, CRISPR, RNAi, dan organisme rekayasa.</small><span class="road-arrow">↗</span></button>
+          <button class="road-card" data-go="environment"><span class="road-no">04</span><strong>Hubungkan dengan lingkungan</strong><small>Bioremediasi, PETase, bioplastik, dan pengolahan limbah.</small><span class="road-arrow">↗</span></button>
+        </div>
+        <div class="callout caution"><strong>Cara menggunakan hub ini</strong><p>Jangan langsung menghafal istilah. Untuk setiap konsep, kuasai tiga hal: <b>apa yang diubah</b>, <b>bagaimana mekanismenya</b>, dan <b>apa konsekuensi atau batasannya</b>. Setelah itu kerjakan soal tanpa melihat catatan.</p></div>
+        <div class="section-heading"><div><div class="eyebrow">LEARNING PROGRESS</div><h2>Progres Anda</h2></div><button class="text-btn" id="resetProgress">Reset progres</button></div>
+        <div class="progress-panel"><div class="progress-big"><strong id="homeProgressText">0%</strong><span>modul ditandai selesai</span></div><div class="progress-track large"><i id="homeProgressBar"></i></div><div id="moduleProgressList" class="module-progress-list"></div></div>
+        <div class="note-box"><strong>Catatan sumber</strong><p>Isi PPT dosen dipertahankan sebagai fondasi. Penjelasan tambahan, rumus, contoh hitungan, dan perkembangan 2024–2026 diberi label <span class="tag tag-extra">PENGAYAAN</span>. PPT tidak memuat paket soal UAS formal atau standar numerik universal.</p></div>
+      </section>
+      <section class="page" id="page-roadmap"><div class="page-head"><div class="eyebrow">STUDY PLAN</div><h1>Peta belajar</h1><p>Urutan ini dirancang agar Anda tidak menghafal CRISPR sebelum memahami DNA, RNA, gen, dan protein.</p></div><div id="roadmapList" class="roadmap-list"></div><div class="callout"><strong>Target penguasaan akhir</strong><p>Anda dapat menjelaskan proses dengan kata-kata sendiri, membaca diagram, menghitung parameter dasar, mengidentifikasi asumsi, dan mengevaluasi manfaat serta risiko penerapan.</p></div></section>
+      <section class="page" id="page-foundations"><div class="page-head"><div class="eyebrow">MODUL 01 · SLIDE 3–5</div><h1>Fondasi molekuler</h1><p>Mulai dari bahasa dasar kehidupan. Semua pembahasan sequencing, synthetic biology, dan genome editing berdiri di atas konsep ini.</p></div><div class="module-body" id="content-foundations"></div></section>
+      <section class="page" id="page-sequencing"><div class="page-head"><div class="eyebrow">MODUL 02 · SLIDE 6–12</div><h1>DNA chips & genome sequencing</h1><p>Bagaimana informasi genetik dibaca, dibandingkan, dan dihubungkan dengan suatu sifat atau penyakit.</p></div><div class="module-body" id="content-sequencing"></div></section>
+      <section class="page" id="page-synthetic"><div class="page-head"><div class="eyebrow">MODUL 03 · SLIDE 5, 13–14</div><h1>Synthetic biology</h1><p>Biologi diperlakukan sebagai sistem yang dapat dirancang, dibangun, diuji, dan diperbaiki.</p></div><div class="module-body" id="content-synthetic"></div></section>
+      <section class="page" id="page-editing"><div class="page-head"><div class="eyebrow">MODUL 04 · SLIDE 19–23</div><h1>Genome editing & genetic engineering</h1><p>Bedakan mengubah ekspresi gen, memasukkan gen, dan menyunting urutan DNA secara terarah.</p></div><div class="module-body" id="content-editing"></div></section>
+      <section class="page" id="page-applications"><div class="page-head"><div class="eyebrow">MODUL 05 · SLIDE 15–18, 33–42</div><h1>Produk bioteknologi</h1><p>Contoh rekayasa genetik untuk kesehatan, pangan, dan material.</p></div><div class="module-body" id="content-applications"></div></section>
+      <section class="page" id="page-environment"><div class="page-head"><div class="eyebrow">MODUL 06 · SLIDE 24–30</div><h1>Mikroba & lingkungan</h1><p>Peran mikroorganisme sebagai pengurai, pengolah limbah, penghasil bioplastik, dan sumber enzim.</p></div><div class="module-body" id="content-environment"></div></section>
+      <section class="page" id="page-enzymes"><div class="page-head"><div class="eyebrow">MODUL 07 · SLIDE 29–30</div><h1>Enzim & extremophiles</h1><p>Hubungan struktur, fungsi, kondisi operasi, dan pemanfaatan biokatalis.</p></div><div class="module-body" id="content-enzymes"></div></section>
+      <section class="page" id="page-biosafety"><div class="page-head"><div class="eyebrow">MODUL 08 · PENGAYAAN KRITIS</div><h1>Biosafety, biosecurity & bioetika</h1><p>Teknologi yang bisa dilakukan belum tentu layak dilakukan. Penggunaan organisme rekayasa harus dinilai berdasarkan risiko dan konteksnya.</p></div><div class="module-body" id="content-biosafety"></div></section>
+      <section class="page" id="page-formulas"><div class="page-head"><div class="eyebrow">TOOLS · CALCULATION</div><h1>Rumus & kalkulator</h1><p>Gunakan kalkulator untuk memahami hubungan variabel. Rumus ini merupakan pengayaan untuk latihan, bukan rumus yang tertulis eksplisit dalam PPT.</p></div><div id="formulaContent"></div></section>
+      <section class="page" id="page-quiz"><div class="page-head"><div class="eyebrow">PRACTICE · 24 QUESTIONS</div><h1>Latihan pilihan ganda</h1><p>Pilih tingkat kesulitan. Jawaban dan pembahasan akan muncul setelah Anda memeriksa soal.</p></div><div class="quiz-toolbar"><label>Kesulitan<select id="quizDifficulty"><option value="all">Semua tingkat</option><option value="mudah">Mudah</option><option value="sedang">Sedang</option><option value="sulit">Sulit</option></select></label><label>Jenis soal<select id="quizType"><option value="all">Semua jenis</option><option value="teori">Teori</option><option value="kalkulasi">Kalkulasi</option><option value="analisis">Analisis kasus</option></select></label><button class="btn secondary" id="shuffleQuiz">Acak soal</button></div><div class="quiz-summary"><span id="quizCount">24 soal</span><span id="quizScore">Belum ada jawaban diperiksa</span></div><div id="quizList"></div></section>
+      <section class="page" id="page-essay"><div class="page-head"><div class="eyebrow">LONG ANSWER · CRITICAL THINKING</div><h1>Latihan esai</h1><p>Jawab dengan struktur: definisi → mekanisme → bukti/contoh → manfaat → risiko/batasan → kesimpulan.</p></div><div id="essayList" class="essay-list"></div></section>
+      <section class="page" id="page-flashcards"><div class="page-head"><div class="eyebrow">ACTIVE RECALL</div><h1>Flashcards</h1><p>Uji ingatan tanpa membaca ulang. Pikirkan jawabannya sebelum membalik kartu.</p></div><div class="flash-wrap"><div class="flash-counter" id="flashCounter">Kartu 1 / 16</div><button class="flash-card" id="flashCard"><span class="flash-label">PERTANYAAN</span><strong id="flashFront"></strong><span class="flash-hint">Ketuk untuk melihat jawaban</span></button><div class="flash-controls"><button class="btn secondary" id="flashPrev">← Sebelumnya</button><button class="btn primary" id="flashFlip">Balik kartu</button><button class="btn secondary" id="flashNext">Berikutnya →</button></div></div></section>
+      <section class="page" id="page-glossary"><div class="page-head"><div class="eyebrow">QUICK REFERENCE</div><h1>Glosarium</h1><p>Istilah penting yang sering tertukar. Cari istilah untuk melihat definisi singkat.</p></div><label class="glossary-search"><span>⌕</span><input id="glossarySearch" type="search" placeholder="Cari istilah..." /></label><div id="glossaryList" class="glossary-list"></div></section>
+      <section class="page" id="page-references"><div class="page-head"><div class="eyebrow">EVIDENCE & READING</div><h1>Referensi & sumber</h1><p>Rujukan resmi dan literatur untuk memeriksa fakta, memperdalam materi, dan menilai klaim di slide.</p></div><div id="referenceList" class="reference-list"></div></section>
+      <footer class="site-footer"><span>Microbes & Synthetic Biology · UAS Learning Hub</span><span>Materi belajar mandiri · Bukan pengganti arahan dosen atau SOP laboratorium</span></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
