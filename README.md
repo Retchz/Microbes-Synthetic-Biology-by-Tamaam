@@ -12,6 +12,13 @@ Paket web belajar interaktif untuk mata kuliah Mikrobiologi. Dibuat sebagai stat
 - 16 flashcards, glosarium, referensi, dan progres belajar lokal.
 - Tampilan responsif untuk desktop dan mobile.
 
+## Pembaruan desain aksesibilitas
+- Palet navy, putih, dan teal dengan kontras teks yang ditingkatkan.
+- Tipografi Atkinson Hyperlegible untuk keterbacaan, dengan fallback Segoe UI/Arial.
+- Ukuran paragraf, tabel, rumus, label, dan pembahasan diperbesar.
+- Navigasi dan kontrol memiliki target sentuh lebih besar serta indikator fokus keyboard.
+- Dark mode disesuaikan agar teks dan panel tetap terbaca.
+
 ## Menjalankan secara lokal
 1. Ekstrak ZIP.
 2. Buka `index.html` menggunakan browser modern.
